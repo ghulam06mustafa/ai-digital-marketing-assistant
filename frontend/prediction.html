@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Marketing | Prediction</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<div class="app-shell">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-logo">✦</div>
+            <div>
+                <div class="brand-name">AI Marketing</div>
+                <div class="brand-tagline">AI-POWERED ASSISTANT</div>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="nav-item">
+                <span class="nav-icon">⌂</span>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="campaigns.html" class="nav-item">
+                <span class="nav-icon">▣</span>
+                <span>Campaigns</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-divider"></div>
+
+        <div class="sidebar-section-title">ACCOUNT</div>
+
+        <nav class="sidebar-nav">
+            <a href="login.html" class="nav-item logout-link" id="logoutLink">
+                <span class="nav-icon">↪</span>
+                <span>Logout</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-promo">
+            <div class="promo-icon">✦</div>
+            <h3>AI Marketing Assistant</h3>
+            <p>
+                Create smarter campaigns, generate content
+                and make data-driven marketing decisions.
+            </p>
+            <a href="campaigns.html" class="promo-button">
+                Manage Campaigns →
+            </a>
+        </div>
+
+        <div class="sidebar-footer">
+            AI-Powered Digital Marketing Assistant
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+            <button class="menu-button" id="menuButton" type="button">
+                ☰
+            </button>
+
+            <div class="search-box">
+                <span class="search-icon">⌕</span>
+                <input
+                    type="search"
+                    placeholder="Search campaigns, content, or reports..."
+                >
+            </div>
+
+            <div class="topbar-actions">
+                <button class="notification-button" type="button">
+                    ♢
+                    <span class="notification-dot">3</span>
+                </button>
+
+                <div class="user-menu">
+                    <div class="avatar">GM</div>
+                    <div class="user-details">
+                        <strong>Ghulam Mustafa</strong>
+                        <span>AI Marketing Assistant</span>
+                    </div>
+                    <span class="user-arrow">⌄</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- PAGE CONTENT -->
+        <section class="page-content">
+
+            <div class="page-header">
+                <div>
+                    <h1>Campaign Success Prediction</h1>
+                    <p>
+                        Machine-learning analysis of campaign success potential.
+                    </p>
+                </div>
+
+                <a href="campaigns.html" class="btn btn-outline">
+                    ← Back to Campaigns
+                </a>
+            </div>
+
+            <!-- CAMPAIGN DETAILS -->
+            <section class="panel">
+                <h2 class="section-title">Campaign Details</h2>
+                <p class="section-subtitle">
+                    Campaign information used as input to the prediction model.
+                </p>
+
+                <div class="result-grid">
+
+                    <div class="result-card">
+                        <div class="label">Campaign</div>
+                        <div class="value" id="campaignName">-</div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="label">Platform</div>
+                        <div class="value" id="platform">-</div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="label">Campaign Goal</div>
+                        <div class="value" id="campaignGoal">-</div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="label">Budget</div>
+                        <div class="value" id="campaignBudget">-</div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="label">Duration</div>
+                        <div class="value" id="campaignDuration">-</div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="label">Product / Service</div>
+                        <div class="value" id="productService">-</div>
+                    </div>
+
+                </div>
+
+                <div class="feature-card" style="margin-top:15px;">
+                    <h3>Target Audience</h3>
+                    <p id="targetAudience">-</p>
+                </div>
+            </section>
+
+            <!-- RUN PREDICTION -->
+            <section class="panel" style="margin-top:18px;">
+
+                <div class="info-strip">
+                    <strong>AI Campaign Prediction</strong>
+                    <br>
+                    The trained machine-learning model evaluates
+                    the campaign configuration and estimates its
+                    probability of success.
+                </div>
+
+                <div class="form-actions">
+                    <button
+                        id="predictButton"
+                        class="btn btn-primary"
+                        type="button"
+                    >
+                        Predict Campaign Success
+                    </button>
+                </div>
+
+                <p
+                    id="predictionMessage"
+                    class="section-subtitle"
+                    role="status"
+                    aria-live="polite"
+                    style="margin-top:12px;"
+                ></p>
+            </section>
+
+            <!-- PREDICTION RESULT -->
+            <section
+                id="predictionResult"
+                style="display:none; margin-top:18px;"
+            >
+
+                <div class="page-header">
+                    <div>
+                        <h2 class="section-title">Prediction Result</h2>
+                        <p class="section-subtitle">
+                            Machine-learning prediction for this campaign.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="result-grid">
+
+                    <div class="result-card">
+                        <div class="label">Success Probability</div>
+                        <div class="value" id="successProbability">0%</div>
+
+                        <div
+                            style="height:8px;background:#e9ecef;border-radius:8px;margin-top:12px;overflow:hidden;"
+                        >
+                            <div
+                                id="predictionProgress"
+                                role="progressbar"
+                                aria-valuemin="0"
+                                aria-valuemax="100"
+                                aria-valuenow="0"
+                                style="height:100%;width:0%;background:#2563eb;border-radius:8px;transition:width .3s;"
+                            ></div>
+                        </div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="label">Expected Performance</div>
+                        <div class="value" id="expectedPerformance">-</div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="label">Risk Level</div>
+                        <div class="value" id="riskLevel">-</div>
+                    </div>
+
+                </div>
+
+                <!-- INTERPRETATION -->
+                <section class="panel" style="margin-top:18px;">
+                    <h2 class="section-title">Prediction Interpretation</h2>
+                    <p
+                        class="section-subtitle"
+                        id="predictionInterpretation"
+                    >
+                        Generate a prediction to see its interpretation.
+                    </p>
+                </section>
+
+                <!-- RECOMMENDATION -->
+                <section class="panel" style="margin-top:18px;">
+                    <h2 class="section-title">Campaign Recommendation</h2>
+                    <p
+                        class="section-subtitle"
+                        id="predictionRecommendation"
+                    >
+                        Your campaign recommendation will appear here.
+                    </p>
+                </section>
+
+            </section>
+
+        </section>
+    </main>
+</div>
+
+<script src="js/protect.js"></script>
+<script src="js/prediction.js?v=4"></script>
+</body>
+</html>

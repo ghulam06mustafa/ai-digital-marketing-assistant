@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Marketing | Campaign Analytics</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/analytics.css">
+</head>
+<body>
+<div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+        <div class="brand">
+            <div class="brand-logo">✦</div>
+            <div>
+                <div class="brand-name">AI Marketing</div>
+                <div class="brand-tagline">Smarter Campaigns. Bigger Results.</div>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="nav-item">
+                <span class="nav-icon">⌂</span><span>Dashboard</span>
+            </a>
+            <a href="campaigns.html" class="nav-item active">
+                <span class="nav-icon">▤</span><span>Campaigns</span>
+            </a>
+            <a href="content-generator.html" class="nav-item">
+                <span class="nav-icon">✎</span><span>Content Generator</span>
+            </a>
+            <a href="prediction.html" class="nav-item">
+                <span class="nav-icon">⌁</span><span>Prediction</span>
+            </a>
+            <a href="recommendations.html" class="nav-item">
+                <span class="nav-icon">✦</span><span>Recommendations</span>
+            </a>
+            <a href="reports.html" class="nav-item">
+                <span class="nav-icon">▥</span><span>Reports</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-divider"></div>
+        <div class="sidebar-section-title">Account</div>
+
+        <nav class="sidebar-nav">
+            <a href="#" class="nav-item">
+                <span class="nav-icon">⚙</span><span>Settings</span>
+            </a>
+            <a href="#" class="nav-item">
+                <span class="nav-icon">◎</span><span>Profile</span>
+            </a>
+            <a href="#" class="nav-item logout-link" id="logoutLink">
+                <span class="nav-icon">↪</span><span>Logout</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-promo">
+            <div class="promo-icon">↗</div>
+            <h3>Turn Ideas into<br>Impact with AI</h3>
+            <p>Create. Predict. Optimize. Grow.</p>
+            <a href="create-campaign.html" class="promo-button">
+                <span>+</span> New Campaign
+            </a>
+        </div>
+
+        <div class="sidebar-footer">
+            © 2026 AI Marketing<br>
+            All rights reserved.
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <button class="menu-button" id="menuButton" type="button">☰</button>
+
+            <div class="search-box">
+                <span class="search-icon">⌕</span>
+                <input type="search" placeholder="Search campaigns, content, or reports...">
+            </div>
+
+            <div class="topbar-actions">
+                <button class="notification-button" type="button">
+                    ♢<span class="notification-dot">3</span>
+                </button>
+                <div class="user-menu">
+                    <div class="avatar">GM</div>
+                    <div class="user-details">
+                        <strong id="userName">User</strong>
+                        <span>AI Marketing Assistant</span>
+                    </div>
+                    <span class="user-arrow">⌄</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="page-content">
+            <div class="page-header">
+                <div>
+                    <h1>Campaign Analytics</h1>
+                    <p>Measure campaign performance using saved and Meta campaign data.</p>
+                </div>
+                <a href="campaigns.html" class="btn btn-outline">← Back to Campaigns</a>
+            </div>
+
+            <p id="analyticsMessage" class="section-subtitle" role="status"></p>
+
+            <section class="kpi-grid">
+                <article class="kpi-card blue">
+                    <div class="kpi-icon">◉</div>
+                    <div>
+                        <span>Total Impressions</span>
+                        <strong id="totalImpressions">0</strong>
+                        <small>Campaign impressions</small>
+                    </div>
+                </article>
+
+                <article class="kpi-card green">
+                    <div class="kpi-icon">↗</div>
+                    <div>
+                        <span>Total Clicks</span>
+                        <strong id="totalClicks">0</strong>
+                        <small>User interactions</small>
+                    </div>
+                </article>
+
+                <article class="kpi-card purple">
+                    <div class="kpi-icon">%</div>
+                    <div>
+                        <span>Engagement Rate</span>
+                        <strong id="engagementRate">0.00%</strong>
+                        <small>Engagements / impressions</small>
+                    </div>
+                </article>
+
+                <article class="kpi-card orange">
+                    <div class="kpi-icon">✓</div>
+                    <div>
+                        <span>Conversion Rate</span>
+                        <strong id="conversionRate">0.00%</strong>
+                        <small>Conversions / impressions</small>
+                    </div>
+                </article>
+            </section>
+
+            <div class="grid grid-2 analytics-detail-grid">
+                <section class="panel">
+                    <h2 class="section-title">Detailed Performance</h2>
+                    <div class="grid grid-3">
+                        <div class="stat-card">
+                            <span>Total Engagements</span>
+                            <strong id="totalEngagements">0</strong>
+                        </div>
+                        <div class="stat-card">
+                            <span>Total Conversions</span>
+                            <strong id="totalConversions">0</strong>
+                        </div>
+                        <div class="stat-card">
+                            <span>CTR</span>
+                            <strong id="ctr">0.00%</strong>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="panel">
+                    <h2 class="section-title">Campaign Performance Insight</h2>
+                    <div id="analyticsInsight" class="output-box ai-box">
+                        Insights will appear when campaign metrics are loaded.
+                    </div>
+                </section>
+            </div>
+
+            <section class="panel analytics-form-panel">
+                <h2 class="section-title">Update Campaign Performance</h2>
+                <p class="section-subtitle">Enter current campaign metrics.</p>
+
+                <form id="analyticsForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="impressions">Impressions</label>
+                            <input id="impressions" type="number" min="0" value="10000" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="clicks">Clicks</label>
+                            <input id="clicks" type="number" min="0" value="750" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="engagements">Engagements</label>
+                            <input id="engagements" type="number" min="0" value="1200" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="conversions">Conversions</label>
+                            <input id="conversions" type="number" min="0" value="150" required>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn btn-primary" type="submit">Update Analytics</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="panel analytics-table-panel" id="metaAnalyticsSection">
+                <div class="analytics-section-heading">
+                    <div>
+                        <h2 class="section-title">Meta Campaign Insights</h2>
+                        <p id="metaAnalyticsMessage" class="section-subtitle" role="status">
+                            Meta insights will load when a Meta account and ad account are connected.
+                        </p>
+                    </div>
+                    <span class="analytics-source-badge">Meta Ads</span>
+                </div>
+
+                <div class="analytics-table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Campaign</th>
+                                <th>Impressions</th>
+                                <th>Clicks</th>
+                                <th>CTR</th>
+                                <th>Spend</th>
+                                <th>Conversions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="metaInsightsBody">
+                            <tr>
+                                <td colspan="6">Meta insights have not been loaded.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="panel analytics-chart-panel">
+                <div class="analytics-chart-header">
+                    <div>
+                        <h2 class="section-title">Performance Chart</h2>
+                        <p class="analytics-chart-subtitle">
+                            Compare the saved metrics for this campaign.
+                        </p>
+                    </div>
+                    <div class="analytics-chart-legend">
+                        <span><i class="analytics-legend-dot impressions"></i> Impressions</span>
+                        <span><i class="analytics-legend-dot clicks"></i> Clicks</span>
+                        <span><i class="analytics-legend-dot engagements"></i> Engagements</span>
+                        <span><i class="analytics-legend-dot conversions"></i> Conversions</span>
+                    </div>
+                </div>
+
+                <div id="analyticsPerformanceChart" class="analytics-chart-wrap">
+                    <div class="analytics-chart-empty">
+                        Loading campaign metrics...
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+</div>
+
+<script src="js/protect.js"></script>
+<script src="js/analytics.js?v=7"></script>
+</body>
+</html>

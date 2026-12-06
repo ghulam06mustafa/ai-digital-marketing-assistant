@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>AI Marketing | Campaign Report</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/reports.css"
+    >
+
+</head>
+
+
+<body>
+
+<div class="app-shell">
+
+
+    <!-- =====================================================
+         SIDEBAR
+         ===================================================== -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <div class="brand-logo">
+                ✦
+            </div>
+
+            <div>
+
+                <div class="brand-name">
+                    AI Marketing
+                </div>
+
+                <div class="brand-tagline">
+                    AI-POWERED ASSISTANT
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <a
+                href="dashboard.html"
+                class="nav-item"
+            >
+                <span class="nav-icon">⌂</span>
+                <span>Dashboard</span>
+            </a>
+
+
+            <a
+                href="campaigns.html"
+                class="nav-item"
+            >
+                <span class="nav-icon">▣</span>
+                <span>Campaigns</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-divider"></div>
+
+
+        <div class="sidebar-section-title">
+            ACCOUNT
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <a
+                href="login.html"
+                class="nav-item logout-link"
+                id="logoutLink"
+            >
+                <span class="nav-icon">↪</span>
+                <span>Logout</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-promo">
+
+            <div class="promo-icon">
+                ✦
+            </div>
+
+            <h3>
+                AI Marketing Assistant
+            </h3>
+
+            <p>
+                Create smarter campaigns, generate content
+                and make data-driven marketing decisions.
+            </p>
+
+            <a
+                href="campaigns.html"
+                class="promo-button"
+            >
+                Manage Campaigns →
+            </a>
+
+        </div>
+
+
+        <div class="sidebar-footer">
+            AI-Powered Digital Marketing Assistant
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         MAIN
+         ===================================================== -->
+
+    <main class="main-content">
+
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                type="button"
+            >
+                ☰
+            </button>
+
+
+            <div class="search-box">
+
+                <span class="search-icon">
+                    ⌕
+                </span>
+
+                <input
+                    type="search"
+                    placeholder="Search campaigns, content, or reports..."
+                >
+
+            </div>
+
+
+            <div class="topbar-actions">
+
+                <button
+                    class="notification-button"
+                    type="button"
+                >
+                    ♢
+
+                    <span class="notification-dot">
+                        3
+                    </span>
+
+                </button>
+
+
+                <div class="user-menu">
+
+                    <div class="avatar">
+                        GM
+                    </div>
+
+                    <div class="user-details">
+
+                        <strong id="userName">
+                            Ghulam Mustafa
+                        </strong>
+
+                        <span>
+                            AI Marketing Assistant
+                        </span>
+
+                    </div>
+
+                    <span class="user-arrow">
+                        ⌄
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- =====================================================
+             REPORT CONTENT
+             ===================================================== -->
+
+        <section class="page-content report-page">
+
+
+            <!-- REPORT HEADER -->
+
+            <div class="report-header">
+
+                <div>
+
+                    <span class="report-eyebrow">
+                        AI MARKETING REPORT
+                    </span>
+
+                    <h1>
+                        Campaign Report
+                    </h1>
+
+                    <p>
+                        Complete AI-powered campaign analysis,
+                        performance and optimization insights.
+                    </p>
+
+                </div>
+
+
+                <div class="report-header-actions">
+
+                    <a
+                        href="campaigns.html"
+                        class="btn btn-outline"
+                    >
+                        ← Back to Campaigns
+                    </a>
+
+
+                    <button
+                        id="printReportButton"
+                        class="btn btn-light"
+                        type="button"
+                    >
+                        Print Report
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 REPORT STATUS
+                 ================================================= -->
+
+            <div
+                id="reportLoading"
+                class="report-loading"
+            >
+
+                <div class="report-spinner"></div>
+
+                <div>
+
+                    <strong>
+                        Generating campaign report...
+                    </strong>
+
+                    <span>
+                        Combining campaign data, analytics,
+                        machine-learning prediction and AI recommendations.
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div
+                id="reportError"
+                class="report-error hidden"
+            >
+
+                <strong>
+                    Unable to generate report
+                </strong>
+
+                <p id="reportErrorMessage">
+                    -
+                </p>
+
+                <button
+                    id="retryReportButton"
+                    class="btn btn-primary"
+                    type="button"
+                >
+                    Retry Report
+                </button>
+
+            </div>
+
+
+            <div
+                id="reportContent"
+                class="hidden"
+            >
+
+
+                <!-- =================================================
+                     CAMPAIGN INFORMATION
+                     ================================================= -->
+
+                <section class="report-panel">
+
+                    <div class="report-panel-header">
+
+                        <div>
+
+                            <span class="panel-eyebrow">
+                                CAMPAIGN OVERVIEW
+                            </span>
+
+                            <h2>
+                                Campaign Information
+                            </h2>
+
+                            <p>
+                                Core information used throughout
+                                the campaign analysis.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="report-stat-grid">
+
+                        <div class="report-stat-card">
+
+                            <span class="report-label">
+                                Campaign
+                            </span>
+
+                            <strong id="campaignName">
+                                -
+                            </strong>
+
+                        </div>
+
+
+                        <div class="report-stat-card">
+
+                            <span class="report-label">
+                                Platform
+                            </span>
+
+                            <strong id="platform">
+                                -
+                            </strong>
+
+                        </div>
+
+
+                        <div class="report-stat-card">
+
+                            <span class="report-label">
+                                Goal
+                            </span>
+
+                            <strong id="goal">
+                                -
+                            </strong>
+
+                        </div>
+
+
+                        <div class="report-stat-card">
+
+                            <span class="report-label">
+                                Budget
+                            </span>
+
+                            <strong id="budget">
+                                -
+                            </strong>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <div class="report-detail-grid">
+
+                        <div class="report-detail-card">
+
+                            <span>
+                                Product / Service
+                            </span>
+
+                            <strong id="productService">
+                                -
+                            </strong>
+
+                        </div>
+
+
+                        <div class="report-detail-card">
+
+                            <span>
+                                Target Audience
+                            </span>
+
+                            <strong id="targetAudience">
+                                -
+                            </strong>
+
+                        </div>
+
+
+                        <div class="report-detail-card">
+
+                            <span>
+                                Campaign Status
+                            </span>
+
+                            <strong id="campaignStatus">
+                                -
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- =================================================
+                     PERFORMANCE
+                     ================================================= -->
+
+                <section class="report-panel">
+
+                    <div class="report-panel-header">
+
+                        <div>
+
+                            <span class="panel-eyebrow">
+                                CAMPAIGN ANALYTICS
+                            </span>
+
+                            <h2>
+                                Campaign Performance
+                            </h2>
+
+                            <p>
+                                Key performance indicators returned
+                                by the campaign analytics system.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="report-kpi-grid">
+
+                        <div class="report-kpi blue">
+
+                            <span>
+                                Impressions
+                            </span>
+
+                            <strong id="impressions">
+                                0
+                            </strong>
+
+                        </div>
+
+
+                        <div class="report-kpi green">
+
+                            <span>
+                                Clicks
+                            </span>
+
+                            <strong id="clicks">
+                                0
+                            </strong>
+
+                        </div>
+
+
+                        <div class="report-kpi purple">
+
+                            <span>
+                                Engagements
+                            </span>
+
+                            <strong id="engagements">
+                                0
+                            </strong>
+
+                        </div>
+
+
+                        <div class="report-kpi cyan">
+
+                            <span>
+                                Conversions
+                            </span>
+
+                            <strong id="conversions">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="report-rate-grid">
+
+                        <div class="rate-card">
+
+                            <span>
+                                CTR
+                            </span>
+
+                            <strong id="ctr">
+                                0%
+                            </strong>
+
+                        </div>
+
+
+                        <div class="rate-card">
+
+                            <span>
+                                Engagement Rate
+                            </span>
+
+                            <strong id="engagementRate">
+                                0%
+                            </strong>
+
+                        </div>
+
+
+                        <div class="rate-card">
+
+                            <span>
+                                Conversion Rate
+                            </span>
+
+                            <strong id="conversionRate">
+                                0%
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- =================================================
+                     ML PREDICTION
+                     ================================================= -->
+
+                <section class="report-panel">
+
+                    <div class="report-panel-header">
+
+                        <div>
+
+                            <span class="panel-eyebrow">
+                                MACHINE LEARNING
+                            </span>
+
+                            <h2>
+                                Campaign Success Prediction
+                            </h2>
+
+                            <p>
+                                Prediction generated from the trained
+                                campaign model.
+                            </p>
+
+                        </div>
+
+                        <span class="report-badge prediction-badge">
+                            ML MODEL
+                        </span>
+
+                    </div>
+
+
+                    <div class="prediction-result-grid">
+
+                        <div class="prediction-card primary">
+
+                            <span>
+                                Success Probability
+                            </span>
+
+                            <strong id="successProbability">
+                                0%
+                            </strong>
+
+                        </div>
+
+
+                        <div class="prediction-card">
+
+                            <span>
+                                Expected Performance
+                            </span>
+
+                            <strong id="expectedPerformance">
+                                -
+                            </strong>
+
+                        </div>
+
+
+                        <div class="prediction-card">
+
+                            <span>
+                                Risk Level
+                            </span>
+
+                            <strong id="riskLevel">
+                                -
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="ai-report-box">
+
+                        <div class="ai-box-icon">
+                            ✦
+                        </div>
+
+                        <div>
+
+                            <span>
+                                Prediction Recommendation
+                            </span>
+
+                            <p id="predictionRecommendation">
+                                -
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- =================================================
+                     AI RECOMMENDATIONS
+                     ================================================= -->
+
+                <section class="report-panel">
+
+                    <div class="report-panel-header">
+
+                        <div>
+
+                            <span class="panel-eyebrow">
+                                OLLAMA AI
+                            </span>
+
+                            <h2>
+                                AI Marketing Recommendations
+                            </h2>
+
+                            <p>
+                                AI-generated campaign strategy
+                                recommendations.
+                            </p>
+
+                        </div>
+
+                        <span class="report-badge ai-badge">
+                            AI GENERATED
+                        </span>
+
+                    </div>
+
+
+                    <div class="recommendation-grid">
+
+
+                        <article class="recommendation-card">
+
+                            <div class="recommendation-icon blue">
+                                ◉
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    Platform Strategy
+                                </h3>
+
+                                <p id="platformRecommendation">
+                                    -
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="recommendation-card">
+
+                            <div class="recommendation-icon green">
+                                ◎
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    Target Audience
+                                </h3>
+
+                                <p id="audienceRecommendation">
+                                    -
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="recommendation-card">
+
+                            <div class="recommendation-icon purple">
+                                ✦
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    Content Strategy
+                                </h3>
+
+                                <p id="contentRecommendation">
+                                    -
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="recommendation-card">
+
+                            <div class="recommendation-icon orange">
+                                ◈
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    Budget Strategy
+                                </h3>
+
+                                <p id="budgetRecommendation">
+                                    -
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="recommendation-card">
+
+                            <div class="recommendation-icon cyan">
+                                ◷
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    Timing Strategy
+                                </h3>
+
+                                <p id="timingRecommendation">
+                                    -
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="recommendation-card overall">
+
+                            <div class="recommendation-icon navy">
+                                ✦
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    Overall Strategy
+                                </h3>
+
+                                <p id="overallRecommendation">
+                                    -
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+                    </div>
+
+                </section>
+
+
+                <!-- =================================================
+                     GENERATED CONTENT
+                     ================================================= -->
+
+                <section class="report-panel">
+
+                    <div class="report-panel-header">
+
+                        <div>
+
+                            <span class="panel-eyebrow">
+                                AI CONTENT
+                            </span>
+
+                            <h2>
+                                Generated Marketing Content
+                            </h2>
+
+                            <p>
+                                Marketing content associated with
+                                the campaign report.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        id="generatedContent"
+                        class="generated-content-box"
+                    >
+                        No generated content available yet.
+                    </div>
+
+                </section>
+
+
+                <!-- =================================================
+                     REPORT ACTIONS
+                     ================================================= -->
+
+                <section class="report-actions-panel">
+
+                    <div>
+
+                        <span class="panel-eyebrow">
+                            REPORT ACTIONS
+                        </span>
+
+                        <h2>
+                            Campaign Report Ready
+                        </h2>
+
+                        <p>
+                            Review the complete analysis above and
+                            print the report for documentation.
+                        </p>
+
+                    </div>
+
+
+                    <div class="report-action-buttons">
+
+                        <button
+                            id="generateReportButton"
+                            class="btn btn-primary"
+                            type="button"
+                        >
+                            ↻ Regenerate Report
+                        </button>
+
+
+                        <button
+                            id="printReportButtonBottom"
+                            class="btn btn-light"
+                            type="button"
+                        >
+                            Print Report
+                        </button>
+
+                    </div>
+
+                </section>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="js/protect.js"></script>
+
+<script src="js/reports.js?v=3"></script>
+
+</body>
+
+</html>

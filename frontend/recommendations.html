@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>AI Marketing | AI Recommendations</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+
+<body>
+
+<div class="app-shell">
+
+
+    <!-- =====================================================
+         SIDEBAR
+         ===================================================== -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <div class="brand-logo">
+                ✦
+            </div>
+
+            <div>
+
+                <div class="brand-name">
+                    AI Marketing
+                </div>
+
+                <div class="brand-tagline">
+                    AI-POWERED ASSISTANT
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <a
+                href="dashboard.html"
+                class="nav-item"
+            >
+                <span class="nav-icon">⌂</span>
+                <span>Dashboard</span>
+            </a>
+
+
+            <a
+                href="campaigns.html"
+                class="nav-item"
+            >
+                <span class="nav-icon">▣</span>
+                <span>Campaigns</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-divider"></div>
+
+
+        <div class="sidebar-section-title">
+            ACCOUNT
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <a
+                href="login.html"
+                class="nav-item logout-link"
+                id="logoutLink"
+            >
+                <span class="nav-icon">↪</span>
+                <span>Logout</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-promo">
+
+            <div class="promo-icon">
+                ✦
+            </div>
+
+            <h3>
+                AI Marketing Assistant
+            </h3>
+
+            <p>
+                Create smarter campaigns, generate content
+                and make data-driven marketing decisions.
+            </p>
+
+            <a
+                href="campaigns.html"
+                class="promo-button"
+            >
+                Manage Campaigns →
+            </a>
+
+        </div>
+
+
+        <div class="sidebar-footer">
+            AI-Powered Digital Marketing Assistant
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+         ===================================================== -->
+
+    <main class="main-content">
+
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                type="button"
+            >
+                ☰
+            </button>
+
+
+            <div class="search-box">
+
+                <span class="search-icon">
+                    ⌕
+                </span>
+
+                <input
+                    type="search"
+                    placeholder="Search campaigns, content, or reports..."
+                >
+
+            </div>
+
+
+            <div class="topbar-actions">
+
+                <button
+                    class="notification-button"
+                    type="button"
+                >
+                    ♢
+
+                    <span class="notification-dot">
+                        3
+                    </span>
+
+                </button>
+
+
+                <div class="user-menu">
+
+                    <div class="avatar">
+                        GM
+                    </div>
+
+
+                    <div class="user-details">
+
+                        <strong id="userName">
+                            Ghulam Mustafa
+                        </strong>
+
+                        <span>
+                            AI Marketing Assistant
+                        </span>
+
+                    </div>
+
+
+                    <span class="user-arrow">
+                        ⌄
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- =====================================================
+             PAGE CONTENT
+             ===================================================== -->
+
+        <section class="page-content">
+
+
+            <div class="page-header">
+
+                <div>
+
+                    <h1>
+                        AI Marketing Recommendations
+                    </h1>
+
+                    <p>
+                        Get campaign-specific strategy recommendations from Ollama AI.
+                    </p>
+
+                </div>
+
+
+                <a
+                    href="campaigns.html"
+                    class="btn btn-outline"
+                >
+                    ← Back to Campaigns
+                </a>
+
+            </div>
+
+
+            <!-- =================================================
+                 GENERATE RECOMMENDATIONS
+                 ================================================= -->
+
+            <section class="panel">
+
+                <div class="info-strip">
+
+                    The recommendation engine combines campaign
+                    information, campaign analytics and ML
+                    prediction results.
+
+                </div>
+
+
+                <div class="form-actions">
+
+                    <button
+                        id="recommendationButton"
+                        class="btn btn-primary"
+                    >
+                        ✦ Generate Recommendations
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 RECOMMENDATION RESULTS
+                 ================================================= -->
+
+            <section
+                id="recommendationResults"
+                style="display:none;margin-top:18px"
+            >
+
+                <div class="feature-grid">
+
+
+                    <div class="feature-card">
+
+                        <h3>
+                            Platform Strategy
+                        </h3>
+
+                        <p id="platformRecommendation">
+                            -
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature-card">
+
+                        <h3>
+                            Target Audience
+                        </h3>
+
+                        <p id="audienceRecommendation">
+                            -
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature-card">
+
+                        <h3>
+                            Content Strategy
+                        </h3>
+
+                        <p id="contentRecommendation">
+                            -
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature-card">
+
+                        <h3>
+                            Budget Strategy
+                        </h3>
+
+                        <p id="budgetRecommendation">
+                            -
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature-card">
+
+                        <h3>
+                            Timing Strategy
+                        </h3>
+
+                        <p id="timingRecommendation">
+                            -
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature-card">
+
+                        <h3>
+                            Overall Strategy
+                        </h3>
+
+                        <p id="overallRecommendation">
+                            -
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="js/protect.js"></script>
+
+<script src="js/recommendations.js?v=2"></script>
+
+</body>
+
+</html>

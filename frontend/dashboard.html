@@ -1,0 +1,673 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Marketing | Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <style>
+        /* META CONNECTION PANEL */
+        .meta-connect-panel {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            padding: 24px 28px;
+            margin-bottom: 28px;
+            background: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 16px;
+            box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+        }
+
+        .meta-connect-content {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .meta-connect-icon {
+            width: 52px;
+            height: 52px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border-radius: 12px;
+            background: #1877f2;
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .meta-connect-panel h2 {
+            margin: 5px 0 6px;
+            font-size: 20px;
+            color: #0f172a;
+        }
+
+        .meta-connect-panel p {
+            margin: 0;
+            color: #64748b;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .meta-connect-panel .btn {
+            flex-shrink: 0;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .meta-connect-panel {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .meta-connect-panel .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<div class="app-shell">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-logo">✦</div>
+
+            <div class="brand-info">
+                <div class="brand-name">AI Marketing</div>
+                <div class="brand-tagline">
+                    Smarter Campaigns. Bigger Results.
+                </div>
+            </div>
+        </div>
+
+        <!-- NAVIGATION -->
+        <div class="sidebar-section-title">WORKSPACE</div>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html"
+               class="nav-item active"
+               aria-current="page">
+                <span class="nav-icon">⌂</span>
+                <span class="nav-text">Dashboard</span>
+            </a>
+
+            <a href="campaigns.html" class="nav-item">
+                <span class="nav-icon">▤</span>
+                <span class="nav-text">Campaigns</span>
+            </a>
+        </nav>
+
+        <!-- CAMPAIGN WORKFLOW -->
+        <div class="sidebar-section-title workflow-title">
+            CAMPAIGN WORKFLOW
+        </div>
+
+        <div class="sidebar-workflow">
+            <div class="workflow-item">
+                <span class="workflow-number">01</span>
+                <span>Create Campaign</span>
+            </div>
+
+            <div class="workflow-line"></div>
+
+            <div class="workflow-item">
+                <span class="workflow-number">02</span>
+                <span>Generate Content</span>
+            </div>
+
+            <div class="workflow-line"></div>
+
+            <div class="workflow-item">
+                <span class="workflow-number">03</span>
+                <span>Analyze &amp; Predict</span>
+            </div>
+
+            <div class="workflow-line"></div>
+
+            <div class="workflow-item">
+                <span class="workflow-number">04</span>
+                <span>Optimize &amp; Report</span>
+            </div>
+        </div>
+
+        <!-- PROMO -->
+        <div class="sidebar-promo">
+            <div class="promo-icon">✦</div>
+
+            <h3>
+                Turn Ideas into
+                <br>
+                Impact with AI
+            </h3>
+
+            <p>Create. Predict. Optimize. Grow.</p>
+
+            <a href="create-campaign.html" class="promo-button">
+                + New Campaign
+            </a>
+        </div>
+
+        <!-- SIDEBAR BOTTOM -->
+        <div class="sidebar-bottom">
+            <a href="login.html"
+               class="nav-item logout-link"
+               id="logoutLink">
+                <span class="nav-icon">↪</span>
+                <span class="nav-text">Logout</span>
+            </a>
+
+            <div class="sidebar-footer">
+                © 2026 AI Marketing
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <button class="menu-button"
+                    id="menuButton"
+                    type="button">
+                ☰
+            </button>
+
+            <div class="search-box">
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="search"
+                    placeholder="Search campaigns, content, or reports..."
+                >
+            </div>
+
+            <div class="topbar-actions">
+
+                <button class="notification-button" type="button">
+                    ♢
+                    <span class="notification-dot">3</span>
+                </button>
+
+                <!-- DYNAMIC LOGGED-IN USER -->
+                <div class="user-menu">
+
+                    <div class="avatar" id="userAvatar">
+                        U
+                    </div>
+
+                    <div class="user-details">
+                        <strong id="userName">User</strong>
+                        <span>AI Marketing Assistant</span>
+                    </div>
+
+                    <span class="user-arrow">⌄</span>
+
+                </div>
+
+            </div>
+        </header>
+
+        <!-- PAGE CONTENT -->
+        <section class="page-content">
+
+            <!-- PAGE HEADER -->
+            <div class="page-header">
+
+                <div class="page-heading">
+
+                    <span class="eyebrow">
+                        MARKETING OVERVIEW
+                    </span>
+
+                    <h1>
+                        Welcome back,
+                        <span id="welcomeName">User</span>
+                        <span class="welcome-wave">👋</span>
+                    </h1>
+
+                    <p>
+                        Here's what's happening with your
+                        marketing campaigns today.
+                    </p>
+
+                </div>
+
+                <div class="page-header-actions">
+
+                    <div class="today-info">
+                        <span>TODAY</span>
+                        <strong id="currentDate">Today</strong>
+                    </div>
+
+                    <a href="create-campaign.html"
+                       class="btn btn-primary">
+                        <span>+</span>
+                        New Campaign
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- META CONNECTION -->
+            <section class="meta-connect-panel">
+
+                <div class="meta-connect-content">
+
+                    <div class="meta-connect-icon">f</div>
+
+                    <div>
+                        <span class="panel-eyebrow">
+                            META INTEGRATION
+                        </span>
+
+                        <h2>Connect Your Meta Account</h2>
+
+                        <p>
+                            Connect your Meta account to retrieve
+                            and manage your existing Facebook
+                            marketing campaigns.
+                        </p>
+                    </div>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="btn btn-primary"
+                    id="connectMetaBtn">
+                    Connect Meta Account
+                </button>
+
+            </section>
+
+            <!-- KPI CARDS -->
+            <section class="stats-grid">
+
+                <!-- TOTAL CAMPAIGNS -->
+                <div class="stat-card stat-blue">
+
+                    <div class="stat-card-header">
+                        <div class="stat-label">Total Campaigns</div>
+                        <div class="stat-icon">▤</div>
+                    </div>
+
+                    <div class="stat-value" id="totalCampaigns">
+                        0
+                    </div>
+
+                    <div class="stat-footer">
+                        <span class="stat-indicator">●</span>
+                        <span>All campaigns</span>
+                    </div>
+
+                </div>
+
+                <!-- TOTAL CLICKS -->
+                <div class="stat-card stat-green">
+
+                    <div class="stat-card-header">
+                        <div class="stat-label">Total Clicks</div>
+                        <div class="stat-icon">↗</div>
+                    </div>
+
+                    <div class="stat-value" id="totalClicks">
+                        0
+                    </div>
+
+                    <div class="stat-footer">
+                        <span class="stat-indicator">●</span>
+                        <span>Across all campaigns</span>
+                    </div>
+
+                </div>
+
+                <!-- TOTAL CONVERSIONS -->
+                <div class="stat-card stat-purple">
+
+                    <div class="stat-card-header">
+                        <div class="stat-label">Total Conversions</div>
+                        <div class="stat-icon">◎</div>
+                    </div>
+
+                    <div class="stat-value" id="totalConversions">
+                        0
+                    </div>
+
+                    <div class="stat-footer">
+                        <span class="stat-indicator">●</span>
+                        <span>Recorded conversions</span>
+                    </div>
+
+                </div>
+
+                <!-- TOTAL SPEND -->
+                <div class="stat-card stat-orange">
+
+                    <div class="stat-card-header">
+                        <div class="stat-label">Total Spend</div>
+                        <div class="stat-icon">▥</div>
+                    </div>
+
+                    <div class="stat-value" id="totalSpend">
+                        PKR 0
+                    </div>
+
+                    <div class="stat-footer">
+                        <span class="stat-indicator neutral">●</span>
+                        <span>Campaign budgets</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- PERFORMANCE SECTION -->
+            <section class="dashboard-two-column">
+
+                <!-- PERFORMANCE PANEL -->
+                <div class="panel performance-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="panel-eyebrow">PERFORMANCE</span>
+
+                            <h2>Campaign Performance</h2>
+
+                            <p>Overview of campaign activity</p>
+                        </div>
+
+                        <a href="campaigns.html" class="panel-link">
+                            View Campaigns →
+                        </a>
+
+                    </div>
+
+                    <div class="performance-summary">
+
+                        <div>
+                            <span>Campaign activity</span>
+                            <strong>Overview</strong>
+                        </div>
+
+                        <div class="chart-legend">
+
+                            <span>
+                                <i class="legend blue"></i>
+                                Impressions
+                            </span>
+
+                            <span>
+                                <i class="legend green"></i>
+                                Clicks
+                            </span>
+
+                            <span>
+                                <i class="legend purple"></i>
+                                Conversions
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div id="campaignPerformanceChart"
+                         class="chart-placeholder">
+
+                        <div class="chart-grid">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <div class="chart-message">
+
+                            <div class="chart-message-icon">◈</div>
+
+                            <strong>Campaign performance</strong>
+
+                            <p>
+                                Performance visualization will appear
+                                when campaign analytics are available.
+                            </p>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- CAMPAIGN STATUS -->
+                <div class="panel status-panel">
+
+                    <div class="panel-header">
+                        <div>
+                            <span class="panel-eyebrow">CAMPAIGNS</span>
+
+                            <h2>Campaign Status</h2>
+
+                            <p>Current campaign distribution</p>
+                        </div>
+                    </div>
+
+                    <div class="status-overview">
+
+                        <div class="status-circle">
+                            <div>
+                                <strong id="dashboardTotal">0</strong>
+                                <span>Total</span>
+                            </div>
+                        </div>
+
+                        <div class="status-list">
+
+                            <div class="status-row">
+                                <div>
+                                    <span class="status-dot active"></span>
+                                    <span>Active</span>
+                                </div>
+                                <strong id="activeCampaigns">0</strong>
+                            </div>
+
+                            <div class="status-row">
+                                <div>
+                                    <span class="status-dot completed"></span>
+                                    <span>Completed</span>
+                                </div>
+                                <strong id="completedCampaigns">0</strong>
+                            </div>
+
+                            <div class="status-row">
+                                <div>
+                                    <span class="status-dot paused"></span>
+                                    <span>Paused</span>
+                                </div>
+                                <strong id="pausedCampaigns">0</strong>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- LOWER SECTION -->
+            <section class="dashboard-bottom-grid">
+
+                <!-- RECENT CAMPAIGNS -->
+                <div class="panel recent-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="panel-eyebrow">WORKSPACE</span>
+
+                            <h2>Recent Campaigns</h2>
+
+                            <p>Your latest marketing campaigns</p>
+                        </div>
+
+                        <a href="campaigns.html" class="panel-link">
+                            View All →
+                        </a>
+
+                    </div>
+
+                    <div class="recent-campaign-list">
+
+                        <div id="recentCampaigns"
+                             class="recent-campaigns">
+
+                            <div class="campaign-empty">
+
+                                <div class="empty-icon">▤</div>
+
+                                <strong>Loading campaigns...</strong>
+
+                                <span>
+                                    Your campaigns will appear here.
+                                </span>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- QUICK ACTIONS -->
+                <div class="panel quick-actions-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <span class="panel-eyebrow">AI WORKFLOW</span>
+
+                            <h2>Quick Actions</h2>
+
+                            <p>Continue your marketing workflow</p>
+                        </div>
+
+                    </div>
+
+                    <div class="quick-actions">
+
+                        <a href="create-campaign.html"
+                           class="quick-action primary-action">
+
+                            <span class="quick-icon">+</span>
+
+                            <span>
+                                <strong>Create Campaign</strong>
+                                <small>Start a new marketing campaign</small>
+                            </span>
+
+                            <span class="quick-arrow">→</span>
+                        </a>
+
+                        <a href="campaigns.html" class="quick-action">
+
+                            <span class="quick-icon">✦</span>
+
+                            <span>
+                                <strong>AI Content</strong>
+                                <small>Generate campaign content</small>
+                            </span>
+
+                            <span class="quick-arrow">→</span>
+                        </a>
+
+                        <a href="campaigns.html" class="quick-action">
+
+                            <span class="quick-icon">◈</span>
+
+                            <span>
+                                <strong>Prediction</strong>
+                                <small>Predict campaign performance</small>
+                            </span>
+
+                            <span class="quick-arrow">→</span>
+                        </a>
+
+                        <a href="campaigns.html" class="quick-action">
+
+                            <span class="quick-icon">◎</span>
+
+                            <span>
+                                <strong>AI Recommendations</strong>
+                                <small>Optimize your campaign strategy</small>
+                            </span>
+
+                            <span class="quick-arrow">→</span>
+                        </a>
+
+                        <a href="campaigns.html" class="quick-action">
+
+                            <span class="quick-icon">▥</span>
+
+                            <span>
+                                <strong>Campaign Reports</strong>
+                                <small>Review campaign reports</small>
+                            </span>
+
+                            <span class="quick-arrow">→</span>
+                        </a>
+
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- AI WORKFLOW BANNER -->
+            <section class="workflow-banner">
+
+                <div class="workflow-banner-icon">✦</div>
+
+                <div class="workflow-banner-content">
+
+                    <span>AI MARKETING WORKFLOW</span>
+
+                    <h2>
+                        One campaign. Complete marketing intelligence.
+                    </h2>
+
+                    <p>
+                        Create your campaign, generate content,
+                        analyze performance, predict results and
+                        optimize your strategy with AI.
+                    </p>
+
+                </div>
+
+                <a href="campaigns.html"
+                   class="workflow-banner-button">
+                    Open Campaign Workspace →
+                </a>
+
+            </section>
+
+        </section>
+    </main>
+</div>
+
+<!-- JAVASCRIPT -->
+<script src="js/protect.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

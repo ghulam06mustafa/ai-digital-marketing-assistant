@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>AI Marketing | Create Campaign</title>
+
+    <link
+        rel="stylesheet"
+        href="css/create-campaign.css?v=2"
+    >
+
+</head>
+
+<body>
+
+<div class="app-shell">
+
+
+    <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+
+            <div class="brand-logo">
+                ✦
+            </div>
+
+            <div class="brand-info">
+
+                <div class="brand-name">
+                    AI Marketing
+                </div>
+
+                <div class="brand-tagline">
+                    Smarter Campaigns. Bigger Results.
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="sidebar-section-title">
+            WORKSPACE
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <a
+                href="dashboard.html"
+                class="nav-item"
+            >
+                <span class="nav-icon">⌂</span>
+                <span>Dashboard</span>
+            </a>
+
+
+            <a
+                href="campaigns.html"
+                class="nav-item active"
+            >
+                <span class="nav-icon">▤</span>
+                <span>Campaigns</span>
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-section-title workflow-title">
+            CAMPAIGN WORKFLOW
+        </div>
+
+
+        <div class="sidebar-workflow">
+
+            <div class="workflow-item active-step">
+                <span class="workflow-number">01</span>
+                <span>Create Campaign</span>
+            </div>
+
+            <div class="workflow-line"></div>
+
+            <div class="workflow-item">
+                <span class="workflow-number">02</span>
+                <span>Generate Content</span>
+            </div>
+
+            <div class="workflow-line"></div>
+
+            <div class="workflow-item">
+                <span class="workflow-number">03</span>
+                <span>Analyze & Predict</span>
+            </div>
+
+            <div class="workflow-line"></div>
+
+            <div class="workflow-item">
+                <span class="workflow-number">04</span>
+                <span>Optimize & Report</span>
+            </div>
+
+        </div>
+
+
+        <div class="sidebar-promo">
+
+            <div class="promo-icon">
+                ✦
+            </div>
+
+            <h3>
+                Turn Ideas into
+                <br>
+                Impact with AI
+            </h3>
+
+            <p>
+                Create. Predict. Optimize. Grow.
+            </p>
+
+            <a
+                href="create-campaign.html"
+                class="promo-button"
+            >
+                + New Campaign
+            </a>
+
+        </div>
+
+
+        <div class="sidebar-bottom">
+
+            <a
+                href="login.html"
+                class="nav-item logout-link"
+            >
+                <span class="nav-icon">↪</span>
+                <span>Logout</span>
+            </a>
+
+            <div class="sidebar-footer">
+                © 2026 AI Marketing
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+
+    <main class="main-content">
+
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                type="button"
+            >
+                ☰
+            </button>
+
+
+            <div class="search-box">
+
+                <span class="search-icon">
+                    ⌕
+                </span>
+
+                <input
+                    type="search"
+                    placeholder="Search campaigns, content, or reports..."
+                >
+
+            </div>
+
+
+            <div class="topbar-actions">
+
+                <button
+                    class="notification-button"
+                    type="button"
+                >
+                    ♢
+                    <span class="notification-dot">3</span>
+                </button>
+
+
+                <div class="topbar-user">
+
+                    <div class="avatar">
+                        GM
+                    </div>
+
+                    <div class="user-details">
+
+                        <strong>
+                            Ghulam Mustafa
+                        </strong>
+
+                        <span>
+                            AI Marketing Assistant
+                        </span>
+
+                    </div>
+
+                    <span class="user-arrow">
+                        ⌄
+                    </span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE -->
+
+        <section class="page-content">
+
+
+            <!-- PAGE HEADER -->
+
+            <div class="page-header">
+
+                <div>
+
+                    <span class="eyebrow">
+                        CAMPAIGN SETUP
+                    </span>
+
+                    <h1>
+                        Create Campaign
+                    </h1>
+
+                    <p>
+                        Define your campaign details before
+                        using the AI marketing tools.
+                    </p>
+
+                </div>
+
+
+                <a
+                    href="campaigns.html"
+                    class="back-button"
+                >
+                    ← Back to Campaigns
+                </a>
+
+            </div>
+
+
+            <!-- =================================================
+                 FORM
+            ================================================== -->
+
+            <form
+                id="createCampaignForm"
+                class="campaign-form"
+            >
+
+
+                <!-- BASIC INFORMATION -->
+
+                <section class="form-panel">
+
+                    <div class="panel-heading">
+
+                        <div class="heading-icon blue">
+                            ◫
+                        </div>
+
+                        <div>
+
+                            <span>
+                                STEP 01
+                            </span>
+
+                            <h2>
+                                Campaign Information
+                            </h2>
+
+                            <p>
+                                Tell us what you are promoting.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-grid two-columns">
+
+
+                        <div class="form-group">
+
+                            <label for="campaignName">
+                                Campaign Name
+                                <span>*</span>
+                            </label>
+
+                            <input
+                                type="text"
+                                id="campaignName"
+                                placeholder="e.g. Summer Sale 2026"
+                                required
+                            >
+
+                            <small>
+                                Give your campaign a clear name.
+                            </small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="productService">
+                                Product / Service
+                                <span>*</span>
+                            </label>
+
+                            <input
+                                type="text"
+                                id="productService"
+                                placeholder="e.g. Online Course"
+                                required
+                            >
+
+                            <small>
+                                What are you marketing?
+                            </small>
+
+                        </div>
+
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- STRATEGY -->
+
+                <section class="form-panel">
+
+                    <div class="panel-heading">
+
+                        <div class="heading-icon purple">
+                            ◈
+                        </div>
+
+                        <div>
+
+                            <span>
+                                STEP 02
+                            </span>
+
+                            <h2>
+                                Campaign Strategy
+                            </h2>
+
+                            <p>
+                                Define the platform, objective and audience.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-grid two-columns">
+
+
+                        <div class="form-group">
+
+                            <label for="platform">
+                                Marketing Platform
+                                <span>*</span>
+                            </label>
+
+                            <select
+                                id="platform"
+                                required
+                            >
+
+                                <option value="">
+                                    Select Platform
+                                </option>
+
+                                <option value="Facebook">
+                                    Facebook
+                                </option>
+
+                                <option value="Instagram">
+                                    Instagram
+                                </option>
+
+                                <option value="TikTok">
+                                    TikTok
+                                </option>
+
+                                <option value="Google Ads">
+                                    Google Ads
+                                </option>
+
+                                <option value="LinkedIn">
+                                    LinkedIn
+                                </option>
+
+                                <option value="YouTube">
+                                    YouTube
+                                </option>
+
+                                <option value="Other">
+                                    Other
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="goal">
+                                Campaign Goal
+                                <span>*</span>
+                            </label>
+
+                            <select
+                                id="goal"
+                                required
+                            >
+
+                                <option value="">
+                                    Select Goal
+                                </option>
+
+                                <option value="Brand Awareness">
+                                    Brand Awareness
+                                </option>
+
+                                <option value="Lead Generation">
+                                    Lead Generation
+                                </option>
+
+                                <option value="Sales">
+                                    Sales
+                                </option>
+
+                                <option value="Website Traffic">
+                                    Website Traffic
+                                </option>
+
+                                <option value="Engagement">
+                                    Engagement
+                                </option>
+
+                                <option value="Conversions">
+                                    Conversions
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="targetAudience">
+                                Target Audience
+                                <span>*</span>
+                            </label>
+
+                            <input
+                                type="text"
+                                id="targetAudience"
+                                placeholder="e.g. University students aged 18–25"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="budget">
+                                Campaign Budget
+                                <span class="unit">
+                                    PKR
+                                </span>
+                            </label>
+
+                            <div class="input-with-prefix">
+
+                                <span>
+                                    PKR
+                                </span>
+
+                                <input
+                                    type="number"
+                                    id="budget"
+                                    min="0"
+                                    step="0.01"
+                                    placeholder="10000"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- SCHEDULE -->
+
+                <section class="form-panel">
+
+                    <div class="panel-heading">
+
+                        <div class="heading-icon cyan">
+                            ◷
+                        </div>
+
+                        <div>
+
+                            <span>
+                                STEP 03
+                            </span>
+
+                            <h2>
+                                Campaign Schedule
+                            </h2>
+
+                            <p>
+                                Set the period for your campaign.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-grid two-columns">
+
+
+                        <div class="form-group">
+
+                            <label for="startDate">
+                                Start Date
+                                <span>*</span>
+                            </label>
+
+                            <input
+                                type="date"
+                                id="startDate"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="endDate">
+                                End Date
+                                <span>*</span>
+                            </label>
+
+                            <input
+                                type="date"
+                                id="endDate"
+                                required
+                            >
+
+                        </div>
+
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- DESCRIPTION -->
+
+                <section class="form-panel">
+
+                    <div class="panel-heading">
+
+                        <div class="heading-icon green">
+                            ✦
+                        </div>
+
+                        <div>
+
+                            <span>
+                                STEP 04
+                            </span>
+
+                            <h2>
+                                Campaign Description
+                            </h2>
+
+                            <p>
+                                Add details that will help the AI understand your campaign.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="description">
+                            Campaign Description
+                        </label>
+
+                        <textarea
+                            id="description"
+                            rows="6"
+                            placeholder="Describe your offer, campaign message, important features, promotions, audience needs, or anything else the AI should know..."
+                        ></textarea>
+
+                        <small>
+                            More context helps the AI generate more relevant marketing content and recommendations.
+                        </small>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- ACTIONS -->
+
+                <div class="form-actions">
+
+                    <a
+                        href="campaigns.html"
+                        class="cancel-button"
+                    >
+                        Cancel
+                    </a>
+
+
+                    <button
+                        type="submit"
+                        id="saveCampaignButton"
+                        class="save-button"
+                    >
+                        Save Campaign
+                    </button>
+
+                </div>
+
+
+            </form>
+
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="js/protect.js"></script>
+
+<script src="js/campaigns.js?v=4"></script>
+
+
+<script>
+
+document.addEventListener(
+    "DOMContentLoaded",
+    function () {
+
+        const menuButton =
+            document.getElementById("menuButton");
+
+        const sidebar =
+            document.getElementById("sidebar");
+
+
+        if (menuButton && sidebar) {
+
+            menuButton.addEventListener(
+                "click",
+                function () {
+
+                    sidebar.classList.toggle(
+                        "mobile-open"
+                    );
+
+                }
+            );
+
+        }
+
+    }
+);
+
+</script>
+
+</body>
+
+</html>

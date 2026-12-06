@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Marketing | Campaigns</title>
+    <link rel="stylesheet" href="css/campaigns.css?v=5">
+</head>
+
+<body>
+<div class="app-shell">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="brand">
+            <div class="brand-logo">✦</div>
+            <div class="brand-info">
+                <div class="brand-name">AI Marketing</div>
+                <div class="brand-tagline">Smarter Campaigns. Bigger Results.</div>
+            </div>
+        </div>
+
+        <div class="sidebar-section-title">WORKSPACE</div>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="nav-item">
+                <span class="nav-icon">⌂</span>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="campaigns.html" class="nav-item active" aria-current="page">
+                <span class="nav-icon">▤</span>
+                <span>Campaigns</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-section-title workflow-title">CAMPAIGN WORKFLOW</div>
+
+        <div class="sidebar-workflow">
+            <div class="workflow-item">
+                <span class="workflow-number">01</span>
+                <span>Create Campaign</span>
+            </div>
+            <div class="workflow-line"></div>
+
+            <div class="workflow-item">
+                <span class="workflow-number">02</span>
+                <span>Generate Content</span>
+            </div>
+            <div class="workflow-line"></div>
+
+            <div class="workflow-item">
+                <span class="workflow-number">03</span>
+                <span>Analyze &amp; Predict</span>
+            </div>
+            <div class="workflow-line"></div>
+
+            <div class="workflow-item">
+                <span class="workflow-number">04</span>
+                <span>Optimize &amp; Report</span>
+            </div>
+        </div>
+
+        <div class="sidebar-promo">
+            <div class="promo-icon">✦</div>
+            <h3>Turn Ideas into<br>Impact with AI</h3>
+            <p>Create. Predict. Optimize. Grow.</p>
+            <a href="create-campaign.html" class="promo-button">+ New Campaign</a>
+        </div>
+
+        <div class="sidebar-bottom">
+            <a href="login.html" class="nav-item logout-link">
+                <span class="nav-icon">↪</span>
+                <span>Logout</span>
+            </a>
+            <div class="sidebar-footer">© 2026 AI Marketing</div>
+        </div>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main-content">
+
+        <!-- Top bar -->
+        <header class="topbar">
+            <button
+                class="menu-button"
+                id="menuButton"
+                type="button"
+                aria-label="Open navigation"
+            >☰</button>
+
+            <div class="search-box">
+                <span class="search-icon">⌕</span>
+                <input
+                    type="search"
+                    id="campaignSearch"
+                    placeholder="Search campaigns..."
+                    autocomplete="off"
+                    aria-label="Search campaigns"
+                >
+            </div>
+
+            <div class="topbar-actions">
+                <button
+                    class="notification-button"
+                    type="button"
+                    aria-label="Notifications"
+                >
+                    ♢
+                    <span class="notification-dot">3</span>
+                </button>
+
+                <div class="topbar-user">
+                    <div class="avatar" id="userAvatar">GM</div>
+                    <div class="user-details">
+                        <strong id="userName">User</strong>
+                        <span>AI Marketing Assistant</span>
+                    </div>
+                    <span class="user-arrow">⌄</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="page-content">
+
+            <!-- Page heading -->
+            <div class="page-header">
+                <div>
+                    <span class="eyebrow">MARKETING WORKSPACE</span>
+                    <h1>Your Campaigns</h1>
+                    <p>Manage your workspace campaigns and connected Meta advertising campaigns in one place.</p>
+                </div>
+
+                <a href="create-campaign.html" class="primary-button">
+                    <span>+</span>
+                    Create Campaign
+                </a>
+            </div>
+
+            <!-- Statistics -->
+            <section class="stats-grid" aria-label="Campaign statistics">
+
+                <article class="stat-card">
+                    <div class="stat-icon blue">▤</div>
+                    <div>
+                        <span>Total Campaigns</span>
+                        <strong id="totalCampaigns">0</strong>
+                        <small>All campaigns</small>
+                    </div>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon green">↗</div>
+                    <div>
+                        <span>Active Campaigns</span>
+                        <strong id="activeCampaigns">0</strong>
+                        <small>Currently active</small>
+                    </div>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon cyan">✓</div>
+                    <div>
+                        <span>Completed</span>
+                        <strong id="completedCampaigns">0</strong>
+                        <small>Finished campaigns</small>
+                    </div>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon purple">◌</div>
+                    <div>
+                        <span>Drafts</span>
+                        <strong id="draftCampaigns">0</strong>
+                        <small>Campaigns in draft</small>
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- Campaign workspace -->
+            <section class="campaign-panel">
+
+                <div class="panel-header">
+                    <div>
+                        <span class="panel-eyebrow">CAMPAIGN MANAGEMENT</span>
+                        <h2>Campaign Workspace</h2>
+                        <p>Choose a campaign to access its marketing tools and management actions.</p>
+                    </div>
+
+                    <div class="workflow-badge">
+                        <span>●</span>
+                        Campaign
+                        <strong>→</strong>
+                        AI Tools
+                    </div>
+                </div>
+
+                <!-- JavaScript inserts Meta account controls here when connected. -->
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Campaign</th>
+                                <th scope="col">Platform</th>
+                                <th scope="col">Goal</th>
+                                <th scope="col">Budget</th>
+                                <th scope="col">Status</th>
+                                <th scope="col" class="actions-heading">Campaign Tools</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="campaignTableBody">
+                            <tr>
+                                <td colspan="6" class="loading-row">
+                                    <div class="loading-content">
+                                        <span class="loading-spinner"></span>
+                                        Loading campaigns...
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+            <!-- Workflow information -->
+            <section class="workflow-card">
+                <div class="workflow-card-icon">✦</div>
+
+                <div class="workflow-card-content">
+                    <span>AI MARKETING WORKFLOW</span>
+                    <h3>One campaign. Complete AI workflow.</h3>
+                    <p>
+                        Select a campaign to generate marketing content, analyze
+                        performance, predict results, receive recommendations,
+                        and prepare a professional report.
+                    </p>
+                </div>
+
+                <div class="workflow-card-arrow">→</div>
+            </section>
+
+        </section>
+    </main>
+</div>
+
+<script src="js/protect.js"></script>
+<script src="js/campaigns.js?v=4"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const search = document.getElementById("campaignSearch");
+    const tableBody = document.getElementById("campaignTableBody");
+    const menuButton = document.getElementById("menuButton");
+    const sidebar = document.getElementById("sidebar");
+
+    if (search && tableBody) {
+        search.addEventListener("input", function () {
+            const query = this.value.toLowerCase().trim();
+
+            tableBody.querySelectorAll("tr").forEach(function (row) {
+                if (!row.cells.length || row.cells.length < 6) {
+                    return;
+                }
+
+                row.style.display = row.textContent.toLowerCase().includes(query)
+                    ? ""
+                    : "none";
+            });
+        });
+    }
+
+    if (menuButton && sidebar) {
+        menuButton.addEventListener("click", function () {
+            sidebar.classList.toggle("mobile-open");
+        });
+    }
+
+    if (sidebar) {
+        document.addEventListener("click", function (event) {
+            if (
+                window.innerWidth <= 768 &&
+                sidebar.classList.contains("mobile-open") &&
+                !sidebar.contains(event.target) &&
+                !menuButton.contains(event.target)
+            ) {
+                sidebar.classList.remove("mobile-open");
+            }
+        });
+    }
+});
+</script>
+
+</body>
+</html>

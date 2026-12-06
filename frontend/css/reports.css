@@ -1,0 +1,1225 @@
+/* =========================================================
+   REPORT PAGE
+   ========================================================= */
+
+.report-page {
+    max-width: 1500px;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.report-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 24px;
+
+    margin-bottom: 24px;
+}
+
+.report-eyebrow,
+.panel-eyebrow {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #2563eb;
+
+    font-size: 9px;
+    font-weight: 800;
+
+    letter-spacing: 1px;
+}
+
+.report-header h1 {
+    margin: 0 0 7px;
+
+    color: #102044;
+
+    font-size: 28px;
+    line-height: 1.2;
+}
+
+.report-header p {
+    margin: 0;
+
+    color: #71809d;
+
+    font-size: 13px;
+}
+
+.report-header-actions {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+}
+
+
+/* =========================================================
+   LOADING
+   ========================================================= */
+
+.report-loading {
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 20px 22px;
+
+    margin-bottom: 20px;
+
+    background: #ffffff;
+
+    border: 1px solid #dfe7f2;
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px rgba(25,48,86,.05);
+}
+
+.report-loading strong {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #243452;
+
+    font-size: 12px;
+}
+
+.report-loading span {
+    color: #7a88a1;
+
+    font-size: 11px;
+}
+
+.report-spinner {
+    width: 25px;
+    height: 25px;
+
+    flex-shrink: 0;
+
+    border: 3px solid #dbe8fb;
+
+    border-top-color: #2563eb;
+
+    border-radius: 50%;
+
+    animation: reportSpin .8s linear infinite;
+}
+
+@keyframes reportSpin {
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* =========================================================
+   ERROR
+   ========================================================= */
+
+.report-error {
+    padding: 20px;
+
+    margin-bottom: 20px;
+
+    background: #fff5f5;
+
+    border: 1px solid #f2caca;
+
+    border-radius: 14px;
+}
+
+.report-error strong {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #b42318;
+
+    font-size: 14px;
+}
+
+.report-error p {
+    margin: 0 0 15px;
+
+    color: #7d3131;
+
+    font-size: 12px;
+
+    line-height: 1.6;
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+/* =========================================================
+   REPORT PANEL
+   ========================================================= */
+
+.report-panel {
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    background: #ffffff;
+
+    border: 1px solid #e2e9f3;
+
+    border-radius: 17px;
+
+    box-shadow: 0 10px 30px rgba(25,48,86,.06);
+}
+
+.report-panel-header {
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-bottom: 20px;
+}
+
+.report-panel-header h2 {
+    margin: 0 0 5px;
+
+    color: #102044;
+
+    font-size: 19px;
+}
+
+.report-panel-header p {
+    margin: 0;
+
+    color: #71809d;
+
+    font-size: 11px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   CAMPAIGN INFO
+   ========================================================= */
+
+.report-stat-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0,1fr));
+
+    gap: 13px;
+}
+
+.report-stat-card {
+    padding: 17px;
+
+    background: #f8fafd;
+
+    border: 1px solid #e2e9f3;
+
+    border-radius: 12px;
+}
+
+.report-stat-card strong {
+    display: block;
+
+    color: #172645;
+
+    font-size: 14px;
+
+    line-height: 1.4;
+}
+
+.report-label,
+.report-detail-card span {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #71809d;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: .7px;
+}
+
+.report-detail-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0,1fr));
+
+    gap: 13px;
+
+    margin-top: 13px;
+}
+
+.report-detail-card {
+    padding: 16px;
+
+    background: #fbfcfe;
+
+    border: 1px solid #e4eaf3;
+
+    border-radius: 12px;
+}
+
+.report-detail-card strong {
+    color: #263756;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   PERFORMANCE KPIs
+   ========================================================= */
+
+.report-kpi-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0,1fr));
+
+    gap: 13px;
+}
+
+.report-kpi {
+    padding: 20px;
+
+    border: 1px solid #e1e8f1;
+
+    border-radius: 13px;
+
+    background: #f8fafd;
+}
+
+.report-kpi span {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #71809d;
+
+    font-size: 10px;
+
+    font-weight: 700;
+}
+
+.report-kpi strong {
+    color: #162747;
+
+    font-size: 23px;
+}
+
+.report-kpi.blue {
+    background: #f1f6ff;
+}
+
+.report-kpi.green {
+    background: #effaf5;
+}
+
+.report-kpi.purple {
+    background: #f5f1ff;
+}
+
+.report-kpi.cyan {
+    background: #eefaff;
+}
+
+
+/* =========================================================
+   RATES
+   ========================================================= */
+
+.report-rate-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 13px;
+
+    margin-top: 13px;
+}
+
+.rate-card {
+    padding: 16px;
+
+    border: 1px solid #e2e9f3;
+
+    border-radius: 12px;
+
+    background: #ffffff;
+}
+
+.rate-card span {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #71809d;
+
+    font-size: 10px;
+}
+
+.rate-card strong {
+    color: #2563eb;
+
+    font-size: 19px;
+}
+
+
+/* =========================================================
+   PREDICTION
+   ========================================================= */
+
+.prediction-result-grid {
+    display: grid;
+
+    grid-template-columns:
+        1.2fr 1fr 1fr;
+
+    gap: 13px;
+}
+
+.prediction-card {
+    padding: 20px;
+
+    background: #f8fafd;
+
+    border: 1px solid #e2e9f3;
+
+    border-radius: 13px;
+}
+
+.prediction-card span {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #71809d;
+
+    font-size: 10px;
+
+    font-weight: 700;
+}
+
+.prediction-card strong {
+    color: #172645;
+
+    font-size: 20px;
+}
+
+.prediction-card.primary {
+    background:
+        linear-gradient(
+            135deg,
+            #eef5ff,
+            #f9fbff
+        );
+
+    border-color: #cddff8;
+}
+
+.prediction-card.primary strong {
+    color: #2563eb;
+
+    font-size: 28px;
+}
+
+.report-badge {
+    display: inline-flex;
+
+    align-items: center;
+
+    padding: 7px 11px;
+
+    border-radius: 20px;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+.prediction-badge {
+    background: #edf4ff;
+
+    color: #2563eb;
+}
+
+.ai-badge {
+    background: #eafaf3;
+
+    color: #09885b;
+}
+
+.ai-report-box {
+    display: flex;
+
+    gap: 12px;
+
+    margin-top: 15px;
+
+    padding: 18px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #eef6ff,
+            #f8fbff
+        );
+
+    border: 1px solid #d6e5f8;
+
+    border-radius: 13px;
+}
+
+.ai-box-icon {
+    width: 36px;
+    height: 36px;
+
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 10px;
+
+    background: #dfeeff;
+
+    color: #2563eb;
+
+    font-weight: 800;
+}
+
+.ai-report-box span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #60718c;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: .7px;
+}
+
+.ai-report-box p {
+    margin: 0;
+
+    color: #34425e;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   RECOMMENDATIONS
+   ========================================================= */
+
+.recommendation-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0,1fr));
+
+    gap: 13px;
+}
+
+.recommendation-card {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    padding: 17px;
+
+    background: #f8fafd;
+
+    border: 1px solid #e2e9f3;
+
+    border-radius: 12px;
+}
+
+.recommendation-card h3 {
+    margin: 2px 0 5px;
+
+    color: #263756;
+
+    font-size: 12px;
+}
+
+.recommendation-card p {
+    margin: 0;
+
+    color: #687892;
+
+    font-size: 11px;
+
+    line-height: 1.65;
+}
+
+.recommendation-icon {
+    width: 34px;
+    height: 34px;
+
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 10px;
+
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.recommendation-icon.blue {
+    background: #eaf2ff;
+    color: #2563eb;
+}
+
+.recommendation-icon.green {
+    background: #eafaf3;
+    color: #16b979;
+}
+
+.recommendation-icon.purple {
+    background: #f1edff;
+    color: #8b5cf6;
+}
+
+.recommendation-icon.orange {
+    background: #fff5e7;
+    color: #f59e0b;
+}
+
+.recommendation-icon.cyan {
+    background: #eafaff;
+    color: #0ea5e9;
+}
+
+.recommendation-icon.navy {
+    background: #e8eef9;
+    color: #102044;
+}
+
+.recommendation-card.overall {
+    background:
+        linear-gradient(
+            135deg,
+            #f4f7fc,
+            #eef5ff
+        );
+}
+
+
+/* =========================================================
+   GENERATED CONTENT
+   ========================================================= */
+
+.generated-content-box {
+    padding: 20px;
+
+    min-height: 130px;
+
+    background: #f8fafd;
+
+    border: 1px solid #e2e9f3;
+
+    border-radius: 13px;
+
+    color: #34425e;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+    white-space: pre-wrap;
+
+    word-break: break-word;
+}
+
+
+/* =========================================================
+   ACTIONS
+   ========================================================= */
+
+.report-actions-panel {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 22px 25px;
+
+    margin-bottom: 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #edf5ff,
+            #ffffff
+        );
+
+    border: 1px solid #cfe0f7;
+
+    border-radius: 16px;
+}
+
+.report-actions-panel h2 {
+    margin: 0 0 5px;
+
+    color: #193566;
+
+    font-size: 17px;
+}
+
+.report-actions-panel p {
+    margin: 0;
+
+    color: #71809d;
+
+    font-size: 11px;
+}
+
+.report-action-buttons {
+    display: flex;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+}
+
+
+/* =========================================================
+   PROFESSIONAL PRINT / PDF FORMAT
+   ========================================================= */
+
+@page {
+    size: A4;
+    margin: 12mm 12mm 14mm 12mm;
+}
+
+
+@media print {
+
+    /* ---------------------------------------------
+       HIDE APPLICATION UI
+       --------------------------------------------- */
+
+    .sidebar,
+    .topbar,
+    .report-header-actions,
+    .report-loading,
+    .report-error,
+    .report-actions-panel,
+    .menu-button {
+        display: none !important;
+    }
+
+
+    /* ---------------------------------------------
+       PAGE RESET
+       --------------------------------------------- */
+
+    html,
+    body {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+
+        background: #ffffff !important;
+
+        color: #102044 !important;
+
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+
+    .main-content {
+        width: 100% !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+
+    .page-content,
+    .report-page {
+        width: 100% !important;
+
+        max-width: none !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+
+    /* ---------------------------------------------
+       REPORT HEADER
+       --------------------------------------------- */
+
+    .report-header {
+        display: block !important;
+
+        margin: 0 0 12mm !important;
+
+        padding: 0 0 5mm !important;
+
+        border-bottom: 2px solid #2563eb !important;
+    }
+
+
+    .report-eyebrow {
+        margin-bottom: 3px !important;
+
+        font-size: 8px !important;
+
+        color: #2563eb !important;
+    }
+
+
+    .report-header h1 {
+        margin: 0 0 4px !important;
+
+        font-size: 25px !important;
+
+        line-height: 1.15 !important;
+
+        color: #102044 !important;
+    }
+
+
+    .report-header p {
+        margin: 0 !important;
+
+        font-size: 10px !important;
+
+        color: #667692 !important;
+    }
+
+
+    /* ---------------------------------------------
+       REPORT CONTENT
+       --------------------------------------------- */
+
+    #reportContent {
+        display: block !important;
+    }
+
+
+    /* ---------------------------------------------
+       REPORT PANELS
+       --------------------------------------------- */
+
+    .report-panel {
+        width: 100% !important;
+
+        margin: 0 0 8mm !important;
+
+        padding: 5mm !important;
+
+        background: #ffffff !important;
+
+        border: 1px solid #dce4ef !important;
+
+        border-radius: 8px !important;
+
+        box-shadow: none !important;
+
+        break-inside: auto !important;
+
+        page-break-inside: auto !important;
+    }
+
+
+    .report-panel-header {
+        margin-bottom: 4mm !important;
+    }
+
+
+    .panel-eyebrow {
+        margin-bottom: 2px !important;
+
+        font-size: 7px !important;
+
+        letter-spacing: .8px !important;
+
+        color: #2563eb !important;
+    }
+
+
+    .report-panel-header h2 {
+        margin: 0 0 2px !important;
+
+        font-size: 16px !important;
+
+        line-height: 1.2 !important;
+
+        color: #102044 !important;
+    }
+
+
+    .report-panel-header p {
+        margin: 0 !important;
+
+        font-size: 9px !important;
+
+        line-height: 1.35 !important;
+
+        color: #71809d !important;
+    }
+
+
+    /* ---------------------------------------------
+       CAMPAIGN INFORMATION
+       --------------------------------------------- */
+
+    .report-stat-grid {
+        grid-template-columns:
+            repeat(2, 1fr) !important;
+
+        gap: 3mm !important;
+    }
+
+
+    .report-stat-card {
+        min-height: 0 !important;
+
+        padding: 3.5mm !important;
+
+        background: #fbfcfe !important;
+
+        border: 1px solid #e1e7ef !important;
+
+        border-radius: 6px !important;
+
+        break-inside: avoid !important;
+    }
+
+
+    .report-label,
+    .report-detail-card span {
+        margin-bottom: 2px !important;
+
+        font-size: 7px !important;
+    }
+
+
+    .report-stat-card strong {
+        font-size: 10px !important;
+
+        line-height: 1.3 !important;
+    }
+
+
+    .report-detail-grid {
+        grid-template-columns:
+            repeat(3, 1fr) !important;
+
+        gap: 3mm !important;
+
+        margin-top: 3mm !important;
+    }
+
+
+    .report-detail-card {
+        padding: 3.5mm !important;
+
+        border-radius: 6px !important;
+
+        break-inside: avoid !important;
+    }
+
+
+    .report-detail-card strong {
+        font-size: 9px !important;
+    }
+
+
+    /* ---------------------------------------------
+       PERFORMANCE
+       --------------------------------------------- */
+
+    .report-kpi-grid {
+        grid-template-columns:
+            repeat(4, 1fr) !important;
+
+        gap: 3mm !important;
+    }
+
+
+    .report-kpi {
+        padding: 4mm !important;
+
+        border-radius: 6px !important;
+
+        break-inside: avoid !important;
+    }
+
+
+    .report-kpi span {
+        margin-bottom: 3px !important;
+
+        font-size: 7px !important;
+    }
+
+
+    .report-kpi strong {
+        font-size: 16px !important;
+    }
+
+
+    .report-rate-grid {
+        grid-template-columns:
+            repeat(3, 1fr) !important;
+
+        gap: 3mm !important;
+
+        margin-top: 3mm !important;
+    }
+
+
+    .rate-card {
+        padding: 3.5mm !important;
+
+        border-radius: 6px !important;
+
+        break-inside: avoid !important;
+    }
+
+
+    .rate-card span {
+        font-size: 7px !important;
+
+        margin-bottom: 2px !important;
+    }
+
+
+    .rate-card strong {
+        font-size: 13px !important;
+    }
+
+
+    /* ---------------------------------------------
+       PAGE 2
+       PREDICTION
+       --------------------------------------------- */
+
+    #reportContent > .report-panel:nth-child(3) {
+        break-before: page !important;
+        page-break-before: always !important;
+    }
+
+
+    .prediction-result-grid {
+        grid-template-columns:
+            1.2fr 1fr 1fr !important;
+
+        gap: 3mm !important;
+    }
+
+
+    .prediction-card {
+        padding: 4mm !important;
+
+        border-radius: 6px !important;
+
+        break-inside: avoid !important;
+    }
+
+
+    .prediction-card span {
+        margin-bottom: 3px !important;
+
+        font-size: 7px !important;
+    }
+
+
+    .prediction-card strong {
+        font-size: 15px !important;
+    }
+
+
+    .prediction-card.primary strong {
+        font-size: 20px !important;
+    }
+
+
+    .ai-report-box {
+        margin-top: 3mm !important;
+
+        padding: 4mm !important;
+
+        border-radius: 6px !important;
+
+        break-inside: avoid !important;
+    }
+
+
+    .ai-box-icon {
+        width: 25px !important;
+        height: 25px !important;
+
+        border-radius: 6px !important;
+    }
+
+
+    .ai-report-box span {
+        font-size: 7px !important;
+    }
+
+
+    .ai-report-box p {
+        font-size: 9px !important;
+
+        line-height: 1.45 !important;
+    }
+
+
+    /* ---------------------------------------------
+       RECOMMENDATIONS
+       --------------------------------------------- */
+
+    .recommendation-grid {
+        grid-template-columns:
+            repeat(2, 1fr) !important;
+
+        gap: 3mm !important;
+    }
+
+
+    .recommendation-card {
+        padding: 3.5mm !important;
+
+        gap: 3mm !important;
+
+        border-radius: 6px !important;
+
+        break-inside: avoid !important;
+    }
+
+
+    .recommendation-icon {
+        width: 23px !important;
+        height: 23px !important;
+
+        border-radius: 5px !important;
+
+        font-size: 9px !important;
+    }
+
+
+    .recommendation-card h3 {
+        margin: 0 0 2px !important;
+
+        font-size: 9px !important;
+    }
+
+
+    .recommendation-card p {
+        font-size: 8px !important;
+
+        line-height: 1.45 !important;
+    }
+
+
+    /* ---------------------------------------------
+       PAGE 3
+       GENERATED CONTENT
+       --------------------------------------------- */
+
+    #reportContent > .report-panel:nth-child(5) {
+        break-before: page !important;
+        page-break-before: always !important;
+    }
+
+
+    .generated-content-box {
+        min-height: 0 !important;
+
+        padding: 5mm !important;
+
+        border-radius: 6px !important;
+
+        font-size: 9px !important;
+
+        line-height: 1.55 !important;
+
+        break-inside: auto !important;
+    }
+
+
+    /* ---------------------------------------------
+       REMOVE EXCESSIVE VERTICAL SPACE
+       --------------------------------------------- */
+
+    .report-panel,
+    .report-stat-card,
+    .report-detail-card,
+    .report-kpi,
+    .rate-card,
+    .prediction-card,
+    .recommendation-card,
+    .generated-content-box {
+        height: auto !important;
+
+        min-height: 0 !important;
+    }
+
+
+    /* ---------------------------------------------
+       LINKS / BUTTONS
+       --------------------------------------------- */
+
+    a {
+        color: inherit !important;
+
+        text-decoration: none !important;
+    }
+
+
+    button {
+        display: none !important;
+    }
+
+}

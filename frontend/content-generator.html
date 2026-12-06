@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Content Generator | AI Marketing Assistant</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/content-generator.css">
+</head>
+
+
+<body>
+
+<div class="app-shell">
+
+    <!-- =====================================================
+         SIDEBAR
+         ===================================================== -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+
+            <div class="brand-logo">
+                ✦
+            </div>
+
+            <div>
+                <div class="brand-name">
+                    AI Marketing
+                </div>
+
+                <div class="brand-tagline">
+                    AI-POWERED ASSISTANT
+                </div>
+            </div>
+
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html" class="nav-item">
+
+                <span class="nav-icon">⌂</span>
+
+                Dashboard
+
+            </a>
+
+
+            <a href="campaigns.html" class="nav-item">
+
+                <span class="nav-icon">▣</span>
+
+                Campaigns
+
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-divider"></div>
+
+
+        <div class="sidebar-section-title">
+            ACCOUNT
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <a
+                href="login.html"
+                class="nav-item logout-link"
+            >
+
+                <span class="nav-icon">↪</span>
+
+                Logout
+
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-promo">
+
+            <div class="promo-icon">
+                ✦
+            </div>
+
+            <h3>
+                AI Marketing Assistant
+            </h3>
+
+            <p>
+                Create smarter campaigns, generate content
+                and make data-driven marketing decisions.
+            </p>
+
+            <a
+                href="campaigns.html"
+                class="promo-button"
+            >
+                Manage Campaigns →
+            </a>
+
+        </div>
+
+
+        <div class="sidebar-footer">
+
+            AI-Powered Digital Marketing Assistant
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+         ===================================================== -->
+
+    <main class="main-content">
+
+
+        <!-- =================================================
+             TOPBAR
+             ================================================= -->
+
+        <header class="topbar">
+
+            <button
+                class="menu-button"
+                type="button"
+                aria-label="Open menu"
+            >
+                ☰
+            </button>
+
+
+            <div class="topbar-title">
+
+                <h1>
+                    AI Content Generator
+                </h1>
+
+                <p>
+                    Create campaign-ready marketing content
+                    with artificial intelligence.
+                </p>
+
+            </div>
+
+
+            <div class="topbar-spacer"></div>
+
+
+            <div class="topbar-user">
+
+                <div class="topbar-user-avatar">
+                    ✦
+                </div>
+
+                <div class="topbar-user-info">
+
+                    <span>
+                        Welcome back
+                    </span>
+
+                    <strong id="topbarUser">
+                        User
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- =================================================
+             PAGE CONTENT
+             ================================================= -->
+
+        <section class="content-page">
+
+
+            <!-- =================================================
+                 PAGE HERO
+                 ================================================= -->
+
+            <div class="content-hero">
+
+                <div class="content-hero-icon">
+                    ✦
+                </div>
+
+                <div>
+
+                    <div class="content-hero-label">
+                        AI CONTENT STUDIO
+                    </div>
+
+                    <h2>
+                        Create Your Marketing Package
+                    </h2>
+
+                    <p>
+                        Generate campaign-specific social media
+                        content, Facebook posts and professional
+                        promotional posters using AI.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 SELECTED CAMPAIGN
+                 ================================================= -->
+
+            <div class="content-card campaign-card">
+
+
+                <div class="section-header">
+
+                    <div class="section-heading">
+
+                        <div class="section-icon">
+                            ▣
+                        </div>
+
+                        <div>
+
+                            <h2>
+                                Selected Campaign
+                            </h2>
+
+                            <p>
+                                Content will be generated specifically
+                                for this campaign.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <a
+                        href="campaigns.html"
+                        class="secondary-button"
+                    >
+                        ← Back to Campaigns
+                    </a>
+
+                </div>
+
+
+                <!-- Loading -->
+
+                <div
+                    id="campaignLoading"
+                    class="loading-box"
+                >
+
+                    <div class="loading-spinner"></div>
+
+                    <span>
+                        Loading campaign information...
+                    </span>
+
+                </div>
+
+
+                <!-- Campaign Information -->
+
+                <div
+                    id="campaignInfo"
+                    class="campaign-info-grid hidden"
+                >
+
+
+                    <div class="campaign-info-item">
+
+                        <span>
+                            Campaign Name
+                        </span>
+
+                        <strong id="campaignName">
+                            -
+                        </strong>
+
+                    </div>
+
+
+                    <div class="campaign-info-item">
+
+                        <span>
+                            Product / Service
+                        </span>
+
+                        <strong id="productService">
+                            -
+                        </strong>
+
+                    </div>
+
+
+                    <div class="campaign-info-item">
+
+                        <span>
+                            Platform
+                        </span>
+
+                        <strong id="campaignPlatform">
+                            -
+                        </strong>
+
+                    </div>
+
+
+                    <div class="campaign-info-item">
+
+                        <span>
+                            Campaign Goal
+                        </span>
+
+                        <strong id="campaignGoal">
+                            -
+                        </strong>
+
+                    </div>
+
+
+                    <div class="campaign-info-item">
+
+                        <span>
+                            Target Audience
+                        </span>
+
+                        <strong id="targetAudience">
+                            -
+                        </strong>
+
+                    </div>
+
+
+                    <div class="campaign-info-item">
+
+                        <span>
+                            Budget
+                        </span>
+
+                        <strong
+                            id="campaignBudget"
+                            class="budget-value"
+                        >
+                            -
+                        </strong>
+
+                    </div>
+
+
+                    <div class="campaign-info-item">
+
+                        <span>
+                            Start Date
+                        </span>
+
+                        <strong id="startDate">
+                            -
+                        </strong>
+
+                    </div>
+
+
+                    <div class="campaign-info-item">
+
+                        <span>
+                            End Date
+                        </span>
+
+                        <strong id="endDate">
+                            -
+                        </strong>
+
+                    </div>
+
+
+                    <div class="campaign-description">
+
+                        <span>
+                            Campaign Description
+                        </span>
+
+                        <p id="campaignDescription">
+                            -
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 GENERATE MARKETING PACKAGE
+                 ================================================= -->
+
+            <div
+                id="generatorSection"
+                class="content-card hidden"
+            >
+
+                <div class="section-header">
+
+                    <div class="section-heading">
+
+                        <div class="section-icon blue">
+                            ✦
+                        </div>
+
+                        <div>
+
+                            <h2>
+                                Generate Marketing Package
+                            </h2>
+
+                            <p>
+                                Give the AI additional instructions
+                                to customize the generated content.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <form id="contentGeneratorForm">
+
+                    <div class="form-group">
+
+                        <label for="additionalInfo">
+
+                            Additional Instructions
+
+                            <span class="optional-label">
+                                Optional
+                            </span>
+
+                        </label>
+
+
+                        <textarea
+                            id="additionalInfo"
+                            rows="6"
+                            placeholder="Example: Use a professional tone, emphasize affordability, target university students, include a limited-time offer..."
+                        ></textarea>
+
+
+                        <div class="input-hint">
+
+                            <span>✦</span>
+
+                            The AI already receives your campaign
+                            details. Add extra instructions only
+                            when you need specific content.
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="generator-actions">
+
+                        <button
+                            type="submit"
+                            id="generateContentButton"
+                            class="primary-button generate-button"
+                        >
+
+                            <span class="button-icon">
+                                ✦
+                            </span>
+
+                            Generate Marketing Package
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+
+                <div
+                    id="generationLoading"
+                    class="loading-box generation-loading hidden"
+                >
+
+                    <div class="loading-spinner"></div>
+
+                    <div>
+
+                        <strong>
+                            AI is generating your marketing package...
+                        </strong>
+
+                        <span>
+                            Creating campaign content, Facebook
+                            assets and poster design.
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 GENERAL CONTENT
+                 ================================================= -->
+
+            <div
+                id="generalContentSection"
+                class="content-card hidden"
+            >
+
+                <div class="section-header">
+
+                    <div class="section-heading">
+
+                        <div class="section-icon green">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <h2>
+                                Generated Marketing Content
+                            </h2>
+
+                            <p>
+                                AI-generated marketing assets for
+                                your campaign.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="section-status">
+                        AI Generated
+                    </div>
+
+                </div>
+
+
+                <div class="content-output-grid">
+
+
+                    <div class="output-box">
+
+                        <label>
+                            Caption
+                        </label>
+
+                        <div id="captionOutput"></div>
+
+                    </div>
+
+
+                    <div class="output-box">
+
+                        <label>
+                            Ad Copy
+                        </label>
+
+                        <div id="adCopyOutput"></div>
+
+                    </div>
+
+
+                    <div class="output-box">
+
+                        <label>
+                            Hashtags
+                        </label>
+
+                        <div id="hashtagsOutput"></div>
+
+                    </div>
+
+
+                    <div class="output-box">
+
+                        <label>
+                            SEO Title
+                        </label>
+
+                        <div id="seoTitleOutput"></div>
+
+                    </div>
+
+
+                    <div class="output-box">
+
+                        <label>
+                            Meta Description
+                        </label>
+
+                        <div id="metaDescriptionOutput"></div>
+
+                    </div>
+
+
+                    <div class="output-box">
+
+                        <label>
+                            Call to Action
+                        </label>
+
+                        <div id="callToActionOutput"></div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 FACEBOOK STUDIO
+                 ================================================= -->
+
+            <div
+                id="facebookStudio"
+                class="content-card hidden"
+            >
+
+                <div class="section-header">
+
+                    <div class="section-heading">
+
+                        <div class="section-icon facebook-icon">
+                            f
+                        </div>
+
+                        <div>
+
+                            <h2>
+                                Facebook Marketing Post
+                            </h2>
+
+                            <p>
+                                Campaign-specific Facebook content
+                                generated by AI.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="section-status blue-status">
+                        Facebook Package
+                    </div>
+
+                </div>
+
+
+                <div class="facebook-studio-grid">
+
+
+                    <!-- =========================================
+                         FACEBOOK EDITOR
+                         ========================================= -->
+
+                    <div class="facebook-editor">
+
+
+                        <div class="studio-label">
+                            CONTENT DETAILS
+                        </div>
+
+
+                        <div class="output-box">
+
+                            <label>
+                                Headline
+                            </label>
+
+                            <div
+                                id="facebookHeadline"
+                                class="editable-output"
+                            ></div>
+
+                        </div>
+
+
+                        <div class="output-box">
+
+                            <label>
+                                Facebook Post
+                            </label>
+
+                            <div
+                                id="facebookPost"
+                                class="editable-output large-output"
+                            ></div>
+
+                        </div>
+
+
+                        <div class="output-box">
+
+                            <label>
+                                Description
+                            </label>
+
+                            <div
+                                id="facebookDescription"
+                                class="editable-output"
+                            ></div>
+
+                        </div>
+
+
+                        <div class="output-box benefits-box">
+
+                            <label>
+                                Key Benefits
+                            </label>
+
+                            <ul id="facebookBenefits"></ul>
+
+                        </div>
+
+
+                        <div class="output-box">
+
+                            <label>
+                                Call to Action
+                            </label>
+
+                            <div
+                                id="facebookCTA"
+                                class="editable-output"
+                            ></div>
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            id="copyFacebookPostButton"
+                            class="secondary-button copy-button"
+                        >
+
+                            <span>
+                                ⧉
+                            </span>
+
+                            Copy Facebook Post
+
+                        </button>
+
+
+                    </div>
+
+
+                    <!-- =========================================
+                         FACEBOOK PREVIEW
+                         ========================================= -->
+
+                    <div class="facebook-preview-wrapper">
+
+                        <div class="preview-heading">
+
+                            <div>
+
+                                <h3>
+                                    Facebook Preview
+                                </h3>
+
+                                <p>
+                                    Approximate social media preview
+                                </p>
+
+                            </div>
+
+                            <span class="preview-badge">
+                                PREVIEW
+                            </span>
+
+                        </div>
+
+
+                        <div class="facebook-preview">
+
+
+                            <!-- Facebook Header -->
+
+                            <div class="facebook-preview-header">
+
+                                <div class="facebook-avatar">
+                                    AI
+                                </div>
+
+
+                                <div class="facebook-profile">
+
+                                    <strong
+                                        id="facebookPageName"
+                                    >
+                                        Campaign
+                                    </strong>
+
+                                    <small>
+                                        Sponsored · 🌐
+                                    </small>
+
+                                </div>
+
+
+                                <span class="facebook-more">
+                                    •••
+                                </span>
+
+                            </div>
+
+
+                            <!-- Post -->
+
+                            <div
+                                id="facebookPreviewText"
+                                class="facebook-preview-text"
+                            >
+                                Your Facebook post preview
+                                will appear here.
+                            </div>
+
+
+                            <!-- Creative -->
+
+                            <div
+                                id="facebookPreviewBanner"
+                                class="facebook-preview-banner"
+                            >
+
+                                <strong>
+                                    Your Campaign
+                                </strong>
+
+                                <span>
+                                    AI Generated Marketing
+                                </span>
+
+                            </div>
+
+
+                            <!-- Reactions -->
+
+                            <div class="facebook-reactions">
+
+                                <span class="reaction-icons">
+                                    👍 ❤️
+                                </span>
+
+                                <span
+                                    id="facebookReactionCount"
+                                >
+                                    Preview
+                                </span>
+
+                            </div>
+
+
+                            <!-- Actions -->
+
+                            <div class="facebook-actions">
+
+                                <span>
+                                    ♡ Like
+                                </span>
+
+                                <span>
+                                    ♧ Comment
+                                </span>
+
+                                <span>
+                                    ↗ Share
+                                </span>
+
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 POSTER STUDIO
+                 ================================================= -->
+
+            <div
+                id="posterStudio"
+                class="content-card hidden"
+            >
+
+                <div class="section-header">
+
+                    <div class="section-heading">
+
+                        <div class="section-icon purple">
+                            ▣
+                        </div>
+
+                        <div>
+
+                            <h2>
+                                Professional Campaign Poster
+                            </h2>
+
+                            <p>
+                                Preview and download a professional
+                                promotional poster for your campaign.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="section-status purple-status">
+                        Poster Studio
+                    </div>
+
+                </div>
+
+
+                <div class="poster-studio-grid">
+
+
+                    <!-- =========================================
+                         POSTER PREVIEW
+                         ========================================= -->
+
+                    <div class="poster-preview-section">
+
+                        <div class="studio-label">
+                            POSTER PREVIEW
+                        </div>
+
+
+                        <div class="poster-preview-container">
+
+                            <canvas
+                                id="posterCanvas"
+                                width="1200"
+                                height="1500"
+                            ></canvas>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <!-- =========================================
+                         POSTER INFORMATION
+                         ========================================= -->
+
+                    <div class="poster-information">
+
+                        <div class="studio-label">
+                            POSTER CONTENT
+                        </div>
+
+
+                        <div class="output-box">
+
+                            <label>
+                                Headline
+                            </label>
+
+                            <div id="posterHeadline"></div>
+
+                        </div>
+
+
+                        <div class="output-box">
+
+                            <label>
+                                Subheadline
+                            </label>
+
+                            <div id="posterSubheadline"></div>
+
+                        </div>
+
+
+                        <div class="output-box">
+
+                            <label>
+                                Body
+                            </label>
+
+                            <div id="posterBody"></div>
+
+                        </div>
+
+
+                        <div class="output-box">
+
+                            <label>
+                                Call to Action
+                            </label>
+
+                            <div id="posterCTA"></div>
+
+                        </div>
+
+
+                        <div class="poster-direction-card">
+
+                            <div class="direction-icon">
+                                ✦
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Visual Direction
+                                </strong>
+
+                                <p id="posterVisualDirection">
+                                    -
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="poster-direction-card">
+
+                            <div class="direction-icon">
+                                ◉
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Color Direction
+                                </strong>
+
+                                <p id="posterColorDirection">
+                                    -
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="poster-direction-card">
+
+                            <div class="direction-icon">
+                                ▦
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Layout
+                                </strong>
+
+                                <p id="posterLayout">
+                                    -
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="poster-actions">
+
+                            <button
+                                type="button"
+                                id="regeneratePosterButton"
+                                class="secondary-button"
+                            >
+
+                                ↻ Regenerate Poster
+
+                            </button>
+
+
+                            <button
+                                type="button"
+                                id="downloadPosterButton"
+                                class="primary-button"
+                            >
+
+                                ↓ Download Poster
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 PUBLISH
+                 ================================================= -->
+
+            <div
+                id="publishSection"
+                class="content-card publish-card hidden"
+            >
+
+                <div class="publish-icon">
+                    ↗
+                </div>
+
+
+                <div class="publish-content">
+
+                    <div class="publish-label">
+                        NEXT STEP
+                    </div>
+
+                    <h2>
+                        Publish to Facebook
+                    </h2>
+
+                    <p>
+                        Publish this campaign content directly
+                        to your connected Facebook Page.
+                    </p>
+
+                </div>
+
+
+                <div class="publish-actions">
+
+                    <button
+                        type="button"
+                        id="publishFacebookButton"
+                        class="primary-button"
+                    >
+                        Publish to Facebook
+                    </button>
+
+
+                    <div
+                        id="facebookPublishStatus"
+                        class="publish-status"
+                    ></div>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+     DO NOT CHANGE
+     ===================================================== -->
+
+<script src="js/protect.js"></script>
+<script src="js/content-generator.js?v=6"></script>
+
+</body>
+
+</html>
